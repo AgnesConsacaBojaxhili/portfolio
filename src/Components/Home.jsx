@@ -52,7 +52,7 @@ export default function Home() {
                         download
                         className="rounded-full border border-orange-500 px-6 py-3 text-sm text-orange-400 transition hover:bg-orange-500/10"
                     >
-                        ⬇ Resume
+                        ⬇ Resume(download)
                     </a>
                 </div>
             </div>
