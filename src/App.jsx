@@ -1,5 +1,6 @@
 import About from "./Components/About";
 import Contact from "./Components/Contact";
+import Education from "./Components/Education";
 import Footer from "./Components/Footer";
 import Home from "./Components/Home";
 import Navbar from "./Components/Navbar";
@@ -16,6 +17,7 @@ export default function App() {
       <Reveal><About /></Reveal>
       <Reveal><Projects /></Reveal>
       <Reveal><Skills /></Reveal>
+      <Reveal><Education /></Reveal>
       <Reveal><Contact /></Reveal>
       <Footer />
     </div>

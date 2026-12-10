@@ -7,7 +7,7 @@ export default function Home() {
             {/* your image goes here */}
             <div className="relative z-10 mx-auto w-full max-w-md">
                 <img
-                    src="/me.jpeg"
+                    src="/me.jpg"
                     alt="Agnes"
                     className="h-[420px] w-full rounded-3xl object-cover md:h-[600px]"
                 />

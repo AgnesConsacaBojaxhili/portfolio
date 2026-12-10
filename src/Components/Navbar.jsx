@@ -5,6 +5,7 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
+  { href: "#education", label: "Education" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -36,7 +37,7 @@ export default function Navbar() {
         <a href="#home" className="flex items-center gap-3">
           {/* logo image here */}
           <img
-            src="/me.jpeg"
+            src="/me.jpg"
             alt="Agnes"
             className="h-9 w-9 rounded-full object-cover"
           />
