@@ -3,7 +3,7 @@ export const projectsDatabase = [
     {
     id: 1,
     title: "NovaHub",
-    technologies: ["HTML5", "CSS3", "React JS"],
+    technologies: ["CSS3", "React JS"],
     description:
       'NovaHub is a Single Page Application built using React JS and react-router-dom. "Nova" means new and "Hub" represents a central place where everything comes together.'
     },
@@ -42,14 +42,19 @@ export const projectsDatabase = [
     description:
       "Designed and developed a fully responsive static YouTube landing page using HTML5 and CSS3 with a modern login interface and layouts optimized for desktop, tablet, and mobile devices."
   },
-  {
+   {
     id: 7,
     title: "Zomato Clone",
     technologies: ["HTML5", "CSS3"],
     description:
       "Designed and developed a fully responsive static Zomato landing page using HTML5 and CSS3 with a modern login interface and layouts optimized for desktop, tablet, and mobile devices."
   },
-  
-  
+  {
+  id: 8,
+  title: "Tic-Tac-Toe",
+  technologies: ["CSS3","React JS"],
+  description:
+    "Built an interactive Tic-Tac-Toe game using React JS with reusable components and useState for managing the board and player turns. Includes winner detection, draw handling and a restart option."
+},
 ]
 

@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <section className="grid min-h-screen items-center gap-10 px-6 pt-28 md:grid-cols-2 md:px-10">
+    <section id="about" className="grid min-h-screen items-center gap-10 px-6 pt-28 md:grid-cols-2 md:px-10">
       {/* your image goes here */}
       <div className="mx-auto h-80 w-80 rounded-full " />
       

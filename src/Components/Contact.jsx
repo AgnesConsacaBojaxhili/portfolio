@@ -135,12 +135,11 @@ const Contact = () => {
           )}
         </form>
 
-        {/* LinkedIn */}
         <div className="mt-8 flex justify-center gap-4">
-          {/* <a href="https://github.com/your-username" target="_blank" rel="noreferrer"
+          <a href="https://github.com/AgnesConsacaBojaxhili" target="_blank" rel="noreferrer"
           className="rounded-full border border-white/10 bg-white/5 px-6 py-3 text-sm transition hover:border-orange-500/60">
           GitHub
-        </a> */}
+        </a>
           <a
             href="https://www.linkedin.com/in/agnes-consaca-bojaxhili-r-109b65329"
             target="_blank"

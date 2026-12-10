@@ -17,10 +17,6 @@ export default function App() {
       <Reveal><Projects /></Reveal>
       <Reveal><Skills /></Reveal>
       <Reveal><Contact /></Reveal>
-      {/* <About/>
-      <Projects/>
-      <Skills/>
-      <Contact/> */}
       <Footer />
     </div>
   )
