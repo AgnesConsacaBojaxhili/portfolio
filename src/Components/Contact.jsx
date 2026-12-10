@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react'
+import { useState } from 'react'
 
 const contactInfo = [
   { label: "Email", value: "ajovita470@gmail.com", href: "mailto:ajovita470@gmail.com" },
@@ -19,9 +19,9 @@ const Contact = () => {
     const formData = new FormData(e.target)
 
     formData.append(
-  "access_key",
-  import.meta.env.VITE_WEB3FORMS_ACCESS_KEY
-)
+      "access_key",
+      import.meta.env.VITE_WEB3FORMS_ACCESS_KEY
+    )
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
@@ -137,6 +137,10 @@ const Contact = () => {
 
         {/* LinkedIn */}
         <div className="mt-8 flex justify-center gap-4">
+          {/* <a href="https://github.com/your-username" target="_blank" rel="noreferrer"
+          className="rounded-full border border-white/10 bg-white/5 px-6 py-3 text-sm transition hover:border-orange-500/60">
+          GitHub
+        </a> */}
           <a
             href="https://www.linkedin.com/in/agnes-consaca-bojaxhili-r-109b65329"
             target="_blank"
@@ -146,7 +150,6 @@ const Contact = () => {
             LinkedIn
           </a>
         </div>
-
       </div>
     </section>
   )
