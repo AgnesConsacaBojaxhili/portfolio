@@ -55,7 +55,7 @@ export default function Navbar() {
         </a>
 
         {/* desktop nav */}
-        <nav className="absolute left-1/2 hidden -translate-x-1/2 gap-1 rounded-full border border-white/10 bg-black/40 p-1 text-sm backdrop-blur md:flex">
+        <nav className="absolute left-1/2 hidden -translate-x-1/2 gap-1 rounded-full liquid-glass px-2 py-1 text-sm md:flex">
           {links.map((l) => (
             <a
               key={l.href}
@@ -91,7 +91,7 @@ export default function Navbar() {
 
       {/* mobile menu */}
       {open && (
-        <nav className="mx-6 flex flex-col gap-1 rounded-2xl border border-white/10 bg-black/80 p-3 backdrop-blur md:hidden">
+        <nav className="mx-6 flex flex-col gap-1 rounded-2xl liquid-glass p-3 md:hidden">
           {links.map((l) => (
             <a
               key={l.href}
