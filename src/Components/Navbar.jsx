@@ -33,6 +33,16 @@ export default function Navbar() {
   }, []);
   return (
     <header className="fixed top-0 left-0 z-50 w-full">
+
+      <svg width="0" height="0" className="absolute">
+        <filter id="glass-distortion" x="0%" y="0%" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.008 0.008" numOctaves="2" seed="92" result="noise" />
+          <feGaussianBlur in="noise" stdDeviation="2" result="blurred" />
+          <feDisplacementMap in="SourceGraphic" in2="blurred" scale="70" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </svg>
+
+
       <div className="flex items-center justify-between px-6 py-5 md:px-10">
         <a href="#home" className="flex items-center gap-3">
           {/* logo image here */}
@@ -51,8 +61,8 @@ export default function Navbar() {
               key={l.href}
               href={l.href}
               className={`rounded-full px-4 py-2 transition hover:text-white ${active === l.href.slice(1)
-                  ? "bg-white/10 text-white"
-                  : "text-white/60 hover:bg-white/10"
+                ? "bg-white/10 text-white"
+                : "text-white/60 hover:bg-white/10"
                 }`}
             >
               {l.label}
@@ -71,7 +81,7 @@ export default function Navbar() {
           {/* hamburger (mobile only) */}
           <button
             onClick={() => setOpen(!open)}
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-black/40 text-xl backdrop-blur md:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-full liquid-glass md:hidden"
             aria-label="Toggle menu"
           >
             {open ? "✕" : "☰"}

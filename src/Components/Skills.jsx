@@ -36,7 +36,7 @@ const Skills = () => {
               {technologies.map((tech) => (
                 <div
                   key={tech}
-                  className="flex flex-col items-center gap-2 rounded-xl bg-white/5 p-4 transition hover:-translate-y-1 hover:bg-white/10"
+                  className="flex flex-col items-center gap-2 rounded-xl border border-transparent bg-white/5 p-4 transition hover:-translate-y-1 hover:border-orange-500/50 hover:bg-white/10 hover:shadow-[0_0_20px_rgba(249,115,22,0.25)]"
                 >
                   {icons[tech] && (
                     <img

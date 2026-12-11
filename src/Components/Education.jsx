@@ -1,12 +1,11 @@
 const education = [
   { title: "Bachelor of Computer Applications (BCA)", place: "Bangalore University", year: "2026", score: "6.5 CGPA" },
-  { title: "12th - CBSE", place: "", year: "2023", score: "74.4%" },
-  { title: "10th - CBSE", place: "", year: "2021", score: "72%" },
+  { title: "12th - CBSE", place: "KVS", year: "2023", score: "74.4%" },
+  { title: "10th - CBSE", place: "KVS", year: "2021", score: "72%" },
 ]
 
 const certifications = [
-  "Java Programming and Aptitude Training – FUEL Organisation",
-  "AI & Soft Skills Internship – Nirmaan Organisation",
+  "Java full stack - QSpyder",
   "NCC (B-Certificate)",
 ]
 
